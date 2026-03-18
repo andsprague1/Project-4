@@ -3,9 +3,49 @@
 
 #include <iostream>
 
+using namespace std;
+
 int main()
 {
-    std::cout << "Hello World!\n";
+	int seconds=0;
+	//Input seconds
+	cout << "Please enter a number of seconds:";
+	cin >> seconds;
+	int minutes = seconds / 60;
+	int hours = minutes / 60;
+	int days = hours / 24;
+
+//	If seconds >= 60
+	if (minutes > 1)
+	{
+		cout << minutes << " minutes "<<endl;
+	}
+	else if (minutes == 1)
+	{
+		cout <<  "1 minute"<<endl;
+	}
+
+	
+	//If seconds > = 3600
+	if (hours == 1)
+	{
+		cout << "1 hour"<<endl;
+	}
+	else if (hours > 1)
+	{
+		cout << hours << " hours" << endl;
+	}
+
+	if (days == 1)
+	{
+		cout << "1 Day" << endl;
+	}
+	else if (days > 1)
+	{
+		cout << days << " Days" << endl;
+	}
+
+	return 0;
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
