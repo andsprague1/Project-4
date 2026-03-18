@@ -2,10 +2,109 @@
 //
 
 #include <iostream>
+using namespace std;
+
+string RED = "Red";
+string BLUE = "Blue";
+string YELLOW = "Yellow";
 
 int main()
 {
-    std::cout << "Hello World!\n";
+	cout << "Please enter 2 primary colors:";
+	string color1, color2;
+	cin >> color1;
+	cin >> color2;
+	if (color1 == RED)
+	{
+		if (color2 == RED)
+		{
+			cout << "The resulting color is RED";
+		}
+		else if (color2 == BLUE)
+		{
+			cout << "The resulting color is PURPLE";
+		}
+		else if (color2 == YELLOW)
+		{
+			cout << "The resulting color is ORANGE";
+		}
+		else
+		{
+			cout << "EROR ERROR";
+		}
+	}
+	else if (color1 == YELLOW)
+	{
+		if (color2 == RED)
+		{
+			cout << "The resulting color is ORANGE";
+		}
+		else if (color2 == BLUE)
+		{
+			cout << "The resulting color is GREEN";
+		}
+		else if (color2 == YELLOW)
+		{
+			cout << "The resulting color is SUPER YELLOW";
+		}
+		else
+		{
+			cout << "EROR ERROR";
+		}
+	}
+	else if (color1 == BLUE)
+	{
+		if (color2 == RED)
+		{
+			cout << "The resulting color is PURPLE";
+		}
+		else if (color2 == BLUE)
+		{
+			cout << "The resulting color is BLUE A BA DA DE DIE";
+		}
+		else if (color2 == YELLOW)
+		{
+			cout << "The resulting color is GREEN";
+		}
+		else
+		{
+			cout << "EROR ERROR";
+		}
+	}
+	else
+	{
+		cout << "The first one is an error";
+	}
+	
+	/*Input color 1
+	Input color 2
+		If color 1 == red
+		If color 2 == red
+		Output red
+		If color 2 == blue
+		Output purple
+		If color 2 == yellow
+		Output orange
+		Else
+		Output error
+		If color 1 == blue
+		If color 2 == red
+		Output purple
+		If color 2 == blue
+		Output blue
+		If color 2 == yellow
+		Output green
+		Else
+		Output error
+		If color 1 == yellow
+		If color 2 == red
+		Output orange
+		If color2 == blue
+		Output green
+		If color 2 == yellow
+		Output yellow
+		Else output error
+	*/
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
