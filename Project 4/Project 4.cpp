@@ -2,10 +2,46 @@
 //
 
 #include <iostream>
-
+#include <string>
+using namespace std;
 int main()
-{
-    std::cout << "Hello World!\n";
+{	
+	string gasName;
+	int seconds;
+	int speed;
+
+	cout << "Please input gas\n Your options are:\n";
+	cout << "Hydrogen" << endl;
+	cout << "Helium" << endl;
+	cout << "Carbon Dioxide" << endl;
+	cout << "Air" << endl;
+
+	//input gas
+	getline(cin, gasName);
+
+	cout << "How many seconds was it?";
+	cin >> seconds;
+
+
+	if (gasName == "Hydrogen")
+		speed = 1270;
+	else if (gasName == "Helium")
+		speed = 972;
+	else if (gasName == "Air")
+		speed = 331.5;
+	else if (gasName == "Carbon Dioxide") 
+		speed = 258;
+	else
+		return -1;
+	if (seconds > 30 or seconds < 1)
+		return -1;
+
+
+	int distance = seconds * speed;
+	cout<<"The sound came from "<< distance<<" Meters away";
+
+
+	return 0;
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
